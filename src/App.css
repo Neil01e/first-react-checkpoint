@@ -1,0 +1,19 @@
+/* App.css - optional styling to enhance the appearance */
+.card {
+  transition: transform 0.2s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  color: #333;
+  font-weight: 300;
+}
+
+.navbar {
+  margin-bottom: 20px;
+}
